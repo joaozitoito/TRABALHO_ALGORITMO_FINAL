@@ -1,0 +1,20 @@
+{
+  "games": [
+    {"id": 1, "title": "Elden Ring", "genre": "RPG", "platform": "PC", "price": 199.90, "release_year": 2022, "stock": 15},
+    {"id": 2, "title": "God of War Ragnarök", "genre": "Ação", "platform": "PS5", "price": 349.90, "release_year": 2022, "stock": 8},
+    {"id": 3, "title": "Forza Horizon 5", "genre": "Corrida", "platform": "Xbox", "price": 249.90, "release_year": 2021, "stock": 12},
+    {"id": 4, "title": "Minecraft", "genre": "Sandbox", "platform": "PC", "price": 99.90, "release_year": 2011, "stock": 30},
+    {"id": 5, "title": "Cyberpunk 2077", "genre": "RPG", "platform": "PC", "price": 159.90, "release_year": 2020, "stock": 10},
+    {"id": 6, "title": "FIFA 23", "genre": "Esporte", "platform": "PS5", "price": 299.90, "release_year": 2022, "stock": 20},
+    {"id": 7, "title": "The Last of Us Part II", "genre": "Ação", "platform": "PS4", "price": 199.90, "release_year": 2020, "stock": 9},
+    {"id": 8, "title": "Hollow Knight", "genre": "Metroidvania", "platform": "PC", "price": 39.90, "release_year": 2017, "stock": 50}
+  ],
+
+  "transactions": [
+    {"id": 1, "gameId": 1, "type": "sale", "quantity": 1, "price": 199.90, "rating": null, "comment": null, "date": "2025-11-02"},
+    {"id": 2, "gameId": 2, "type": "sale", "quantity": 1, "price": 349.90, "rating": null, "comment": null, "date": "2025-11-01"},
+    {"id": 3, "gameId": 5, "type": "review", "quantity": 0, "price": 0, "rating": 5, "comment": "Depois dos patches ficou MUITO bom!", "date": "2025-10-25"},
+    {"id": 4, "gameId": 4, "type": "review", "quantity": 0, "price": 0, "rating": 4, "comment": "Clássico, mas ainda divertido pra caramba.", "date": "2025-10-15"},
+    {"id": 5, "gameId": 3, "type": "sale", "quantity": 2, "price": 499.80, "rating": null, "comment": null, "date": "2025-11-03"}
+  ]
+}
